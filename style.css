@@ -332,9 +332,9 @@ a { color: inherit; text-decoration: none; }
 /* ---------- Prices ---------- */
 .prices {
   display: grid;
-  grid-template-columns: 1fr;
+  grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
   gap: 16px;
-  max-width: 520px;
+  max-width: 760px;
 }
 
 .price-card {
@@ -459,7 +459,6 @@ a { color: inherit; text-decoration: none; }
 /* ---------- Responsive ---------- */
 @media (min-width: 640px) {
   .features { grid-template-columns: repeat(3, 1fr); }
-  .prices { grid-template-columns: 1fr 1fr; }
   .agenda { grid-template-columns: 1fr 1fr; }
 }
 
