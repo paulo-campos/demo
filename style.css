@@ -414,6 +414,39 @@ a { color: inherit; text-decoration: none; }
   margin: 8px 0 0;
 }
 
+/* ---------- House photo ---------- */
+.house-photo, .stage-photo {
+  margin: 0 0 24px;
+  border-radius: var(--radius);
+  overflow: hidden;
+  border: 1px solid var(--border);
+  background: var(--bg-3);
+}
+
+.house-photo img, .stage-photo img {
+  width: 100%;
+  height: auto;
+  display: block;
+}
+
+.house-photo {
+  max-width: 100%;
+}
+
+.stage-photo {
+  max-width: 760px;
+  margin: 24px auto 0;
+}
+
+.bio-highlight {
+  font-family: 'Anton', 'Oswald', sans-serif;
+  font-size: clamp(22px, 5vw, 34px);
+  line-height: 1.1;
+  color: var(--accent-2);
+  margin: 0 0 14px;
+  letter-spacing: 0.5px;
+}
+
 /* ---------- Responsive ---------- */
 @media (min-width: 640px) {
   .features { grid-template-columns: repeat(3, 1fr); }
