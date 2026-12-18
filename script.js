@@ -13,7 +13,7 @@
   }
 
   var params = new URLSearchParams(window.location.search);
-  var slug = params.get('casa');
+  var slug = params.get('casa') || 'kremlin';
 
   function render(data) {
     document.title = data.titulo_pagina || '';
@@ -154,11 +154,13 @@
   }
 
   function load() {
-    if (!slug) return;
     fetch('./data/' + encodeURIComponent(slug) + '.json')
       .then(function (r) { if (!r.ok) throw new Error('not found'); return r.json(); })
       .then(render)
-      .catch(function () { /* leave page blank on failure */ });
+      .catch(function () {
+        if (slug !== 'kremlin') { slug = 'kremlin'; load(); }
+        else { document.getElementById('hero-title').textContent = 'Não foi possível carregar os dados desta casa'; }
+      });
   }
 
   load();
