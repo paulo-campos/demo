@@ -13,8 +13,7 @@
   }
 
   var params = new URLSearchParams(window.location.search);
-  var slug = params.get('casa') || 'kremlin';
-  var triedFallback = false;
+  var slug = params.get('casa');
 
   function render(data) {
     document.title = data.titulo_pagina || '';
@@ -155,12 +154,11 @@
   }
 
   function load() {
+    if (!slug) return;
     fetch('./data/' + encodeURIComponent(slug) + '.json')
       .then(function (r) { if (!r.ok) throw new Error('not found'); return r.json(); })
       .then(render)
-      .catch(function () {
-        if (!triedFallback && slug !== 'kremlin') { triedFallback = true; slug = 'kremlin'; load(); }
-      });
+      .catch(function () { /* leave page blank on failure */ });
   }
 
   load();
