@@ -165,5 +165,3 @@
 
   load();
 })();
-JSON
-echo written
