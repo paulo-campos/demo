@@ -1,0 +1,31 @@
+{
+  "slug": "kremlin",
+  "nome": "Kremlin Gastropub Brasil",
+  "titulo_linhas": ["Kremlin", "Gastropub", "Brasil"],
+  "instagram": "kremlingastropubbrasil",
+  "seguidores": "29,5 mil",
+  "eyebrow": "Gastropub de rock · Boqueirão · Praia Grande",
+  "tagline": "Rock, comida boa e música ao vivo",
+  "citacao": "O melhor #gastropub da baixada!",
+  "sobre_texto": "Gastropub de rock com música ao vivo no Boqueirão, em Praia Grande.",
+  "endereco": "R. Mococa, 189 - Boqueirão, Praia Grande - SP",
+  "bairro": "Boqueirão",
+  "cidade": "Praia Grande",
+  "whatsapp": "5513981450645",
+  "whatsapp_rotulo": "(13) 98145-0645",
+  "maps_link": "https://maps.app.goo.gl/CXrjz3MeMjkmLuES7",
+  "titulo_pagina": "Kremlin Gastropub Brasil — Gastropub de rock em Praia Grande",
+  "descricao": "Kremlin Gastropub Brasil — gastropub de rock com música ao vivo no Boqueirão, Praia Grande. Agenda da semana, entrada e como chegar.",
+  "foto_salao": "assets/kremlin/kremlin-salao.jpg",
+  "foto_palco": "assets/kremlin/kremlin-palco.jpg",
+  "shows": [
+    {"dia_semana": "Quinta", "data": "17/12", "hora": "21h", "banda": "Dirty Soul", "descricao": "Tributo a Linkin Park, Limp Bizkit, Korn, System of a Down e Slipknot"},
+    {"dia_semana": "Sexta", "data": "18/12", "hora": "21h", "banda": "Papa Roach Experience BR", "descricao": "Tributo a Papa Roach"},
+    {"dia_semana": "Sábado", "data": "19/12", "hora": "21h", "banda": "Gurvan"},
+    {"dia_semana": "Sábado", "data": "19/12", "hora": "23h", "banda": "Ton Cremon"}
+  ],
+  "precos": [
+    {"rotulo": "Homem", "valor": "R$ 20"},
+    {"rotulo": "Mulher", "valor": "R$ 15", "nota": "Mulher VIP até 20h", "destaque": true}
+  ]
+}

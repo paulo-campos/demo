@@ -1,0 +1,31 @@
+{
+  "slug": "sebas",
+  "nome": "Seba's Rock Bar",
+  "titulo_linhas": ["Seba's", "Rock", "Bar"],
+  "instagram": "sebas_rock_bar",
+  "seguidores": "150 mil",
+  "eyebrow": "Rock e flashback · Boqueirão · Curitiba",
+  "tagline": "Rock, flashback e open food",
+  "sobre_texto": "Referência em rock e flashback em Curitiba há 19 anos. Open food, shows e baladas no Boqueirão.",
+  "endereco": "Rua Anne Frank, 3644 - Boqueirão, Curitiba - PR",
+  "bairro": "Boqueirão",
+  "cidade": "Curitiba",
+  "whatsapp": "5541999161134",
+  "whatsapp_rotulo": "(41) 99916-1134",
+  "titulo_pagina": "Seba's Rock Bar — Rock e flashback em Curitiba",
+  "descricao": "Seba's Rock Bar — referência em rock e flashback em Curitiba há 19 anos. Agenda da semana, entrada e como chegar.",
+  "shows": [
+    {"dia_semana": "Sexta", "data": "18/12", "banda": "Flash N' Back", "descricao": "Open Food + Flash N' Back, abertura Goma Bass"},
+    {"dia_semana": "Sábado", "data": "19/12", "hora": "21h", "banda": "The Shadettes", "descricao": "Nazareth Cover"},
+    {"dia_semana": "Sábado", "data": "19/12", "hora": "23h", "banda": "Tinto Seco", "descricao": "Tributo a Led Zeppelin, Deep Purple, Black Sabbath e AC/DC"},
+    {"dia_semana": "Sábado", "data": "19/12", "hora": "01h", "banda": "Made in CWB", "descricao": "Iron Maiden Cover"},
+    {"dia_semana": "Sexta", "data": "25/12", "hora": "21h", "banda": "Embalos de Sebaldo — Santa Claus", "descricao": "DJ Madrox e DJ Jeison Salles, dance music anos 70, 80, 90 e 2000"},
+    {"dia_semana": "Domingo", "data": "17/01/2027", "banda": "31 anos do Aqualung Bar", "descricao": "Aniversário de 31 anos do Aqualung Bar, celebrado no Sebas"},
+    {"dia_semana": "Sábado", "data": "27/02/2027", "banda": "Heitor Gomes & Amigos", "descricao": "Ex-Charlie Brown Jr. e CPM 22, com Linkin Park Brasil Cover na abertura"}
+  ],
+  "precos": [
+    {"rotulo": "Open Food (sex 18/12)", "valor": "R$ 69,90"},
+    {"rotulo": "Entrada (sáb 19/12)", "valor": "R$ 30"},
+    {"rotulo": "Entrada (sex 25/12)", "valor": "R$ 35"}
+  ]
+}
