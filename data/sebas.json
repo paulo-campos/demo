@@ -14,6 +14,8 @@
   "whatsapp_rotulo": "(41) 99916-1134",
   "titulo_pagina": "Seba's Rock Bar — Rock e flashback em Curitiba",
   "descricao": "Seba's Rock Bar — referência em rock e flashback em Curitiba há 19 anos. Agenda da semana, entrada e como chegar.",
+  "foto_salao": "assets/sebas/sebas-salao.jpg",
+  "foto_palco": "assets/sebas/sebas-palco.jpg",
   "shows": [
     {"dia_semana": "Sexta", "data": "18/12", "banda": "Flash N' Back", "descricao": "Open Food + Flash N' Back, abertura Goma Bass"},
     {"dia_semana": "Sábado", "data": "19/12", "hora": "21h", "banda": "The Shadettes", "descricao": "Nazareth Cover"},
