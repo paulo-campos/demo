@@ -1,0 +1,32 @@
+{
+  "slug": "vikings",
+  "nome": "Vikings Pub Beer",
+  "titulo_linhas": ["Vikings", "Pub", "Beer"],
+  "instagram": "vikingspubbeer",
+  "seguidores": "22,4 mil",
+  "eyebrow": "Pub viking · Orla · Peruíbe",
+  "tagline": "Rock, chopp artesanal e clima medieval na orla de Peruíbe",
+  "sobre_texto": "Pub temático viking na orla de Peruíbe, com rock ao vivo, chopp artesanal, espetinhos e tábuas. Almoço de sexta a domingo (12h–17h) e pub de quinta a domingo (18h–00h). Kids e pet friendly.",
+  "endereco": "Av. Gov. Mário Covas Júnior, 4275 - Cidade Nova, Peruíbe - SP",
+  "bairro": "Cidade Nova",
+  "cidade": "Peruíbe",
+  "whatsapp": "5513991736870",
+  "whatsapp_rotulo": "(13) 99173-6870",
+  "maps_link": "https://www.google.com/maps/search/?api=1&query=Vikings+Pub+Beer+Peru%C3%ADbe",
+  "titulo_pagina": "Vikings Pub Beer — Pub viking com rock ao vivo em Peruíbe",
+  "descricao": "Vikings Pub Beer — pub temático viking na orla de Peruíbe, com rock ao vivo, chopp artesanal e gastronomia. Agenda da semana, entrada e como chegar.",
+  "foto_salao": "assets/vikings/vikings-salao.jpg",
+  "foto_palco": "assets/vikings/vikings-palco.jpg",
+  "shows": [
+    {"dia_semana": "Sexta", "data": "18/12", "hora": "21h", "banda": "Round 3", "descricao": "Rock nacional e internacional"},
+    {"dia_semana": "Sábado", "data": "19/12", "hora": "20h", "banda": "Black Lilith", "descricao": "Show de aniversário de 1 ano do Vikings Pub Beer"},
+    {"dia_semana": "Sábado", "data": "26/12", "hora": "20h30", "banda": "Expresso 73", "descricao": "Rock ao vivo"},
+    {"dia_semana": "Quinta", "data": "31/12", "hora": "20h30", "banda": "DJ Nilson D'Rossi", "descricao": "Réveillon 2027 — Vikings Sunset Beach, com ceia completa"}
+  ],
+  "precos": [
+    {"rotulo": "Entrada (sáb 19/12)", "valor": "R$ 15,00"},
+    {"rotulo": "Réveillon 31/12 — individual (1º lote)", "valor": "R$ 149,00"},
+    {"rotulo": "Réveillon 31/12 — casal (1º lote)", "valor": "R$ 289,00"},
+    {"rotulo": "Réveillon 31/12 — mesa 4 pessoas (1º lote)", "valor": "R$ 569,00"}
+  ]
+}

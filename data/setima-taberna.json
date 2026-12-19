@@ -1,0 +1,31 @@
+{
+  "slug": "setima-taberna",
+  "nome": "A Sétima Taberna",
+  "titulo_linhas": ["A Sétima", "Taberna", "São Paulo"],
+  "instagram": "asetimataberna",
+  "seguidores": "48 mil",
+  "eyebrow": "Pub de rock · Vila Formosa · São Paulo",
+  "tagline": "Rock, cerveja e comida caseira num pub 24h",
+  "sobre_texto": "Pub e restaurante na Vila Formosa, em São Paulo, aberto 24 horas de terça a domingo, com bandas de rock, jazz e blues ao vivo, cerveja e comida caseira.",
+  "endereco": "Av. Dr. Eduardo Cotching, 2546 - Vila Formosa, São Paulo - SP, 03306-606",
+  "bairro": "Vila Formosa",
+  "cidade": "São Paulo",
+  "maps_link": "https://www.google.com/maps/search/?api=1&query=A+S%C3%A9tima+Taberna%2C+Av.+Dr.+Eduardo+Cotching%2C+2546%2C+S%C3%A3o+Paulo+-+SP",
+  "titulo_pagina": "A Sétima Taberna — Pub de rock na Vila Formosa, São Paulo",
+  "descricao": "A Sétima Taberna — pub 24h com bandas de rock, jazz e blues ao vivo, restaurante e cerveja na Vila Formosa, São Paulo. Agenda da semana, entrada e como chegar.",
+  "foto_salao": "assets/setima-taberna/setima-salao.jpg",
+  "foto_palco": "assets/setima-taberna/setima-palco.jpg",
+  "shows": [
+    {"dia_semana": "Sexta", "data": "18/12", "hora": "22h", "banda": "Roots", "descricao": "Tributo ao Sepultura"},
+    {"dia_semana": "Sexta", "data": "18/12", "hora": "22h", "banda": "Hollywood Again", "descricao": "Clássicos do rock"},
+    {"dia_semana": "Sábado", "data": "19/12", "hora": "22h", "banda": "Edinho Ramalho", "descricao": "Tributo a Zé Ramalho"},
+    {"dia_semana": "Sábado", "data": "19/12", "hora": "00h", "banda": "Claudio Luar", "descricao": "Tributo a Raul Seixas"},
+    {"dia_semana": "Domingo", "data": "20/12", "hora": "16h", "banda": "Lord Rock"},
+    {"dia_semana": "Domingo", "data": "20/12", "hora": "16h", "banda": "App Rock"},
+    {"dia_semana": "Domingo", "data": "20/12", "hora": "16h", "banda": "Clave Noturna"}
+  ],
+  "precos": [
+    {"rotulo": "Entrada (sex 18/12 e sáb 19/12)", "valor": "R$ 10", "nota": "Mulheres VIP até 21h", "destaque": true},
+    {"rotulo": "Entrada (dom 20/12)", "valor": "Grátis", "nota": "Entrada livre"}
+  ]
+}
