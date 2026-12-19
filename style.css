@@ -331,8 +331,8 @@ a { color: inherit; text-decoration: none; }
 
 /* ---------- Prices ---------- */
 .prices {
-  display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(170px, 1fr));
+  display: flex;
+  flex-wrap: wrap;
   gap: 16px;
   max-width: 760px;
 }
@@ -347,6 +347,7 @@ a { color: inherit; text-decoration: none; }
   align-items: center;
   justify-content: space-between;
   gap: 12px;
+  flex: 1 1 160px;
 }
 
 .price-card--highlight {
