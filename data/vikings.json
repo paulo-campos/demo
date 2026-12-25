@@ -1,7 +1,11 @@
 {
   "slug": "vikings",
   "nome": "Vikings Pub Beer",
-  "titulo_linhas": ["Vikings", "Pub", "Beer"],
+  "titulo_linhas": [
+    "Vikings",
+    "Pub",
+    "Beer"
+  ],
   "instagram": "vikingspubbeer",
   "seguidores": "22,4 mil",
   "eyebrow": "Pub viking · Orla · Peruíbe",
@@ -18,15 +22,94 @@
   "foto_salao": "assets/vikings/vikings-salao.jpg",
   "foto_palco": "assets/vikings/vikings-palco.jpg",
   "shows": [
-    {"dia_semana": "Sexta", "data": "18/12", "hora": "21h", "banda": "Round 3", "descricao": "Rock nacional e internacional"},
-    {"dia_semana": "Sábado", "data": "19/12", "hora": "20h", "banda": "Black Lilith", "descricao": "Show de aniversário de 1 ano do Vikings Pub Beer"},
-    {"dia_semana": "Sábado", "data": "26/12", "hora": "20h30", "banda": "Expresso 73", "descricao": "Rock ao vivo"},
-    {"dia_semana": "Quinta", "data": "31/12", "hora": "20h30", "banda": "DJ Nilson D'Rossi", "descricao": "Réveillon 2027 — Vikings Sunset Beach, com ceia completa"}
+    {
+      "dia_semana": "Sexta",
+      "data": "18/12",
+      "hora": "21h",
+      "banda": "Round 3",
+      "descricao": "Rock nacional e internacional",
+      "genero": "Rock nacional e internacional"
+    },
+    {
+      "dia_semana": "Sábado",
+      "data": "19/12",
+      "hora": "20h",
+      "banda": "Black Lilith",
+      "descricao": "Show de aniversário de 1 ano do Vikings Pub Beer",
+      "genero": "Aniversário de 1 ano"
+    },
+    {
+      "dia_semana": "Sábado",
+      "data": "26/12",
+      "hora": "20h30",
+      "banda": "Expresso 73",
+      "descricao": "Rock ao vivo",
+      "genero": "Rock"
+    },
+    {
+      "dia_semana": "Quinta",
+      "data": "31/12",
+      "hora": "20h30",
+      "banda": "DJ Nilson D'Rossi",
+      "descricao": "Réveillon 2027 — Vikings Sunset Beach, com ceia completa",
+      "genero": "Réveillon 2027"
+    }
   ],
   "precos": [
-    {"rotulo": "Entrada (sáb 19/12)", "valor": "R$ 15,00"},
-    {"rotulo": "Réveillon 31/12 — individual (1º lote)", "valor": "R$ 149,00"},
-    {"rotulo": "Réveillon 31/12 — casal (1º lote)", "valor": "R$ 289,00"},
-    {"rotulo": "Réveillon 31/12 — mesa 4 pessoas (1º lote)", "valor": "R$ 569,00"}
+    {
+      "rotulo": "Entrada (sáb 19/12)",
+      "valor": "R$ 15,00"
+    },
+    {
+      "rotulo": "Réveillon 31/12 — individual (1º lote)",
+      "valor": "R$ 149,00"
+    },
+    {
+      "rotulo": "Réveillon 31/12 — casal (1º lote)",
+      "valor": "R$ 289,00"
+    },
+    {
+      "rotulo": "Réveillon 31/12 — mesa 4 pessoas (1º lote)",
+      "valor": "R$ 569,00"
+    }
+  ],
+  "tema": {
+    "accent": "#5aa9e6"
+  },
+  "telefone": "(13) 3150-0711",
+  "horarios": [
+    "Qui 18h–23h30",
+    "Sex 17h–23h30",
+    "Sáb 12h–23h30",
+    "Dom 12h–21h"
+  ],
+  "cardapio": [
+    {
+      "item": "Prato executivo",
+      "descricao": "Arroz, farofa, vinagrete, batata e 2 espetos",
+      "preco": "R$ 41,90"
+    },
+    {
+      "item": "Espetinhos",
+      "descricao": "Espetinhos na brasa"
+    },
+    {
+      "item": "Tábuas",
+      "descricao": "Tábuas para compartilhar"
+    },
+    {
+      "item": "Chopp artesanal",
+      "descricao": "Chopp da casa"
+    },
+    {
+      "item": "Hidromel",
+      "descricao": "Hidromel artesanal"
+    }
+  ],
+  "depoimentos": [
+    {
+      "texto": "Conheci ontem e gostei bastante. Vale a pena conhecer.",
+      "autor": "Comentário no Threads"
+    }
   ]
 }

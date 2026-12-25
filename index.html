@@ -10,47 +10,96 @@
   <link href="https://fonts.googleapis.com/css2?family=Anton&family=Oswald:wght@400;500;600;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet" />
   <link rel="stylesheet" href="./style.css" />
 </head>
-<body>
-  <header class="hero" id="top">
-    <div class="hero__bg" aria-hidden="true"></div>
-    <div class="hero__overlay" aria-hidden="true"></div>
-    <div class="container hero__content">
-      <p class="hero__eyebrow" id="hero-eyebrow"></p>
-      <h1 class="hero__title" id="hero-title"></h1>
-      <p class="hero__bio" id="hero-bio" hidden></p>
-      <div class="hero__cta">
-        <a class="btn btn--primary" href="#agenda" id="cta-agenda">Ver agenda da semana</a>
-        <a class="btn btn--ghost" id="cta-instagram" href="#" target="_blank" rel="noopener noreferrer" hidden>Instagram</a>
-        <a class="btn btn--whatsapp" id="cta-whatsapp-hero" href="#" target="_blank" rel="noopener noreferrer" hidden>Reservas pelo WhatsApp</a>
-      </div>
+<body class="is-loading">
+  <header class="nav" id="nav">
+    <div class="container nav__inner">
+      <a class="nav__brand" href="#top" id="nav-nome"></a>
+      <button class="nav__toggle" id="nav-toggle" type="button" aria-label="Abrir menu" aria-expanded="false" aria-controls="nav-links">
+        <span></span><span></span><span></span>
+      </button>
+      <nav class="nav__links" id="nav-links" aria-label="Navegação principal">
+        <a href="#agenda" data-section="agenda">Agenda</a>
+        <a href="#sobre" data-section="sobre">A Casa</a>
+        <a href="#galeria" data-section="galeria">Galeria</a>
+        <a href="#cardapio" data-section="cardapio">Cardápio</a>
+        <a href="#depoimentos" data-section="depoimentos">Depoimentos</a>
+        <a href="#entrada" data-section="entrada">Entrada</a>
+        <a href="#como-chegar" data-section="como-chegar">Como Chegar</a>
+      </nav>
+      <a class="btn btn--whatsapp btn--sm" id="nav-whatsapp" href="#" target="_blank" rel="noopener noreferrer" hidden>WhatsApp</a>
     </div>
-    <a class="hero__scroll" href="#sobre" aria-label="Rolar para baixo">
-      <span></span>
-    </a>
   </header>
 
-  <main>
-    <section class="section section--dark" id="sobre">
-      <div class="container">
-        <p class="section__kicker">A casa</p>
-        <h2 class="section__title" id="sobre-tagline"></h2>
-        <figure class="house-photo" id="house-photo" hidden>
-          <img id="house-photo-img" src="" alt="" loading="lazy" />
-        </figure>
-        <p class="bio-highlight" id="bio-highlight" hidden></p>
-        <p class="lead" id="sobre-texto"></p>
+  <main id="top">
+    <section class="hero" id="hero">
+      <div class="hero__bg" id="hero-bg" aria-hidden="true"></div>
+      <div class="hero__overlay" aria-hidden="true"></div>
+      <div class="container hero__content">
+        <p class="hero__eyebrow" id="hero-eyebrow"></p>
+        <h1 class="hero__title" id="hero-title"></h1>
+        <p class="hero__tagline" id="hero-tagline"></p>
+        <p class="hero__rating" id="hero-rating" hidden></p>
+        <p class="hero__next" id="hero-next" hidden></p>
+        <div class="hero__cta">
+          <a class="btn btn--primary" href="#agenda">Ver agenda</a>
+          <a class="btn btn--whatsapp" id="cta-whatsapp-hero" href="#" target="_blank" rel="noopener noreferrer" hidden>Reservas no WhatsApp</a>
+        </div>
       </div>
+      <a class="hero__scroll" href="#agenda" aria-label="Ver agenda"><span></span></a>
     </section>
 
     <section class="section" id="agenda">
       <div class="container">
         <p class="section__kicker">Esta semana</p>
         <h2 class="section__title">Agenda de shows</h2>
-        <p class="lead lead--muted">Programação da semana.</p>
-        <ul class="agenda" role="list" id="agenda-list"></ul>
-        <figure class="stage-photo" id="stage-photo" hidden>
-          <img id="stage-photo-img" src="" alt="" loading="lazy" />
-        </figure>
+        <p class="lead lead--muted">Toque num show pra ver os detalhes e reservar sua mesa.</p>
+        <div class="agenda-grid" id="agenda-list" role="list"></div>
+      </div>
+    </section>
+
+    <section class="section section--dark" id="sobre">
+      <div class="container sobre__grid">
+        <div>
+          <p class="section__kicker">A casa</p>
+          <h2 class="section__title" id="sobre-tagline"></h2>
+          <p class="bio-highlight" id="bio-highlight" hidden></p>
+          <p class="lead" id="sobre-texto"></p>
+          <dl class="facts" id="facts"></dl>
+        </div>
+        <div class="sobre__photos">
+          <figure class="photo" id="house-photo" hidden>
+            <img id="house-photo-img" src="" alt="" loading="lazy" />
+            <figcaption>Salão</figcaption>
+          </figure>
+          <figure class="photo" id="stage-photo" hidden>
+            <img id="stage-photo-img" src="" alt="" loading="lazy" />
+            <figcaption>Palco</figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="galeria">
+      <div class="container">
+        <p class="section__kicker">A casa por dentro</p>
+        <h2 class="section__title">Galeria</h2>
+        <div class="gallery" id="gallery"></div>
+      </div>
+    </section>
+
+    <section class="section section--dark" id="cardapio">
+      <div class="container">
+        <p class="section__kicker">Pra comer e beber</p>
+        <h2 class="section__title">Cardápio</h2>
+        <ul class="menu" id="menu-list"></ul>
+      </div>
+    </section>
+
+    <section class="section" id="depoimentos">
+      <div class="container">
+        <p class="section__kicker">Quem foi, volta</p>
+        <h2 class="section__title">Depoimentos</h2>
+        <div class="quotes" id="quotes"></div>
       </div>
     </section>
 
@@ -63,15 +112,16 @@
     </section>
 
     <section class="section" id="como-chegar">
-      <div class="container">
-        <p class="section__kicker">Como chegar</p>
-        <h2 class="section__title">Onde estamos</h2>
-        <p class="lead lead--muted" id="endereco"></p>
-        <div class="map-wrap" id="map-wrap" hidden>
-          <iframe id="map-iframe" src="" width="100%" height="300" style="border:0" loading="lazy" title="Mapa"></iframe>
+      <div class="container chegar__grid">
+        <div>
+          <p class="section__kicker">Como chegar</p>
+          <h2 class="section__title">Onde estamos</h2>
+          <p class="lead" id="endereco"></p>
+          <dl class="facts" id="chegar-facts"></dl>
         </div>
-        <div class="map-actions" id="map-actions" hidden>
-          <a class="btn btn--primary" id="maps-link" href="#" target="_blank" rel="noopener noreferrer">Abrir no Google Maps</a>
+        <div class="chegar__actions">
+          <a class="btn btn--primary" id="maps-link" href="#" target="_blank" rel="noopener noreferrer" hidden>Abrir no Google Maps</a>
+          <a class="btn btn--whatsapp" id="chegar-whatsapp" href="#" target="_blank" rel="noopener noreferrer" hidden>Chamar no WhatsApp</a>
         </div>
       </div>
     </section>
@@ -79,18 +129,30 @@
 
   <footer class="footer">
     <div class="container footer__inner">
-      <div class="footer__brand">
+      <div>
         <h2 class="footer__name" id="footer-nome"></h2>
         <p class="footer__addr" id="footer-addr"></p>
+        <p class="footer__hours" id="footer-horas"></p>
       </div>
-      <a class="btn btn--instagram" id="footer-instagram" href="#" target="_blank" rel="noopener noreferrer" hidden>
+      <a class="footer__instagram" id="footer-instagram" href="#" target="_blank" rel="noopener noreferrer" hidden>
         <svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true" fill="currentColor"><path d="M7 2C4.24 2 2 4.24 2 7v10c0 2.76 2.24 5 5 5h10c2.76 0 5-2.24 5-5V7c0-2.76-2.24-5-5-5H7zm10 2c1.65 0 3 1.35 3 3v10c0 1.65-1.35 3-3 3H7c-1.65 0-3-1.35-3-3V7c0-1.65 1.35-3 3-3h10zm-5 3a5 5 0 100 10 5 5 0 000-10zm0 2a3 3 0 110 6 3 3 0 010-6zm4.5-2.25a1.25 1.25 0 100 2.5 1.25 1.25 0 000-2.5z"/></svg>
         <span id="footer-instagram-handle"></span>
       </a>
-      <a class="btn btn--whatsapp" id="footer-whatsapp" href="#" target="_blank" rel="noopener noreferrer" hidden>Reservas pelo WhatsApp</a>
-      <p class="footer__copy" id="footer-copy"></p>
+      <p class="footer__demo">Demonstração — site para casas de rock por Crivo Sonoro</p>
     </div>
   </footer>
+
+  <div class="modal" id="show-modal" hidden role="dialog" aria-modal="true" aria-labelledby="modal-band">
+    <div class="modal__card">
+      <button class="modal__close" id="modal-close" type="button" aria-label="Fechar">×</button>
+      <p class="modal__date" id="modal-date"></p>
+      <h3 class="modal__band" id="modal-band"></h3>
+      <p class="modal__genre" id="modal-genre" hidden></p>
+      <p class="modal__desc" id="modal-desc" hidden></p>
+      <p class="modal__price" id="modal-price" hidden></p>
+      <a class="btn btn--whatsapp" id="modal-whatsapp" href="#" target="_blank" rel="noopener noreferrer" hidden>Reservar mesa no WhatsApp</a>
+    </div>
+  </div>
 
   <script src="./script.js"></script>
 </body>

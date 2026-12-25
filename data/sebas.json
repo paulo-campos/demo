@@ -1,7 +1,11 @@
 {
   "slug": "sebas",
   "nome": "Seba's Rock Bar",
-  "titulo_linhas": ["Seba's", "Rock", "Bar"],
+  "titulo_linhas": [
+    "Seba's",
+    "Rock",
+    "Bar"
+  ],
   "instagram": "sebas_rock_bar",
   "seguidores": "150 mil",
   "eyebrow": "Rock e flashback · Boqueirão · Curitiba",
@@ -17,17 +21,123 @@
   "foto_salao": "assets/sebas/sebas-salao.jpg",
   "foto_palco": "assets/sebas/sebas-palco.jpg",
   "shows": [
-    {"dia_semana": "Sexta", "data": "18/12", "banda": "Flash N' Back", "descricao": "Open Food + Flash N' Back, abertura Goma Bass"},
-    {"dia_semana": "Sábado", "data": "19/12", "hora": "21h", "banda": "The Shadettes", "descricao": "Nazareth Cover"},
-    {"dia_semana": "Sábado", "data": "19/12", "hora": "23h", "banda": "Tinto Seco", "descricao": "Tributo a Led Zeppelin, Deep Purple, Black Sabbath e AC/DC"},
-    {"dia_semana": "Sábado", "data": "19/12", "hora": "01h", "banda": "Made in CWB", "descricao": "Iron Maiden Cover"},
-    {"dia_semana": "Sexta", "data": "25/12", "hora": "21h", "banda": "Embalos de Sebaldo — Santa Claus", "descricao": "DJ Madrox e DJ Jeison Salles, dance music anos 70, 80, 90 e 2000"},
-    {"dia_semana": "Domingo", "data": "17/01/2027", "banda": "31 anos do Aqualung Bar", "descricao": "Aniversário de 31 anos do Aqualung Bar, celebrado no Sebas"},
-    {"dia_semana": "Sábado", "data": "27/02/2027", "banda": "Heitor Gomes & Amigos", "descricao": "Ex-Charlie Brown Jr. e CPM 22, com Linkin Park Brasil Cover na abertura"}
+    {
+      "dia_semana": "Sexta",
+      "data": "18/12",
+      "banda": "Flash N' Back",
+      "descricao": "Open Food + Flash N' Back, abertura Goma Bass",
+      "genero": "Flashback"
+    },
+    {
+      "dia_semana": "Sábado",
+      "data": "19/12",
+      "hora": "21h",
+      "banda": "The Shadettes",
+      "descricao": "Nazareth Cover",
+      "genero": "Nazareth Cover"
+    },
+    {
+      "dia_semana": "Sábado",
+      "data": "19/12",
+      "hora": "23h",
+      "banda": "Tinto Seco",
+      "descricao": "Tributo a Led Zeppelin, Deep Purple, Black Sabbath e AC/DC",
+      "genero": "Tributo · Led Zeppelin, Deep Purple, Black Sabbath, AC/DC"
+    },
+    {
+      "dia_semana": "Sábado",
+      "data": "19/12",
+      "hora": "01h",
+      "banda": "Made in CWB",
+      "descricao": "Iron Maiden Cover",
+      "genero": "Iron Maiden Cover"
+    },
+    {
+      "dia_semana": "Sexta",
+      "data": "25/12",
+      "hora": "21h",
+      "banda": "Embalos de Sebaldo — Santa Claus",
+      "descricao": "DJ Madrox e DJ Jeison Salles, dance music anos 70, 80, 90 e 2000",
+      "genero": "Dance 70/80/90/2000"
+    },
+    {
+      "dia_semana": "Domingo",
+      "data": "17/01/2027",
+      "banda": "31 anos do Aqualung Bar",
+      "descricao": "Aniversário de 31 anos do Aqualung Bar, celebrado no Sebas",
+      "genero": "Aniversário"
+    },
+    {
+      "dia_semana": "Sábado",
+      "data": "27/02/2027",
+      "banda": "Heitor Gomes & Amigos",
+      "descricao": "Ex-Charlie Brown Jr. e CPM 22, com Linkin Park Brasil Cover na abertura",
+      "genero": "Rock nacional"
+    }
   ],
   "precos": [
-    {"rotulo": "Open Food (sex 18/12)", "valor": "R$ 69,90"},
-    {"rotulo": "Entrada (sáb 19/12)", "valor": "R$ 30"},
-    {"rotulo": "Entrada (sex 25/12)", "valor": "R$ 35"}
-  ]
+    {
+      "rotulo": "Open Food (sex 18/12)",
+      "valor": "R$ 69,90"
+    },
+    {
+      "rotulo": "Entrada (sáb 19/12)",
+      "valor": "R$ 30"
+    },
+    {
+      "rotulo": "Entrada (sex 25/12)",
+      "valor": "R$ 35"
+    }
+  ],
+  "tema": {
+    "accent": "#f59e0b"
+  },
+  "avaliacao": {
+    "nota": 4.6,
+    "total": "3,2 mil avaliações no Google"
+  },
+  "telefone": "(41) 99916-1134",
+  "horarios": [
+    "Qui 19h–00h",
+    "Sex 19h–01h",
+    "Sáb 19h–03h"
+  ],
+  "cardapio": [
+    {
+      "item": "Rodízio open food",
+      "descricao": "Comida passando direto nas mesas",
+      "preco": "R$ 69,90"
+    },
+    {
+      "item": "Carne de onça",
+      "descricao": "Clássico curitibano"
+    },
+    {
+      "item": "Anéis de cebola",
+      "descricao": "Porção"
+    },
+    {
+      "item": "Caipirão",
+      "descricao": "Caipirinha gigante, vários sabores — tem até de banana"
+    },
+    {
+      "item": "Balde de cerveja",
+      "descricao": "Baldes e torres com promoção"
+    }
+  ],
+  "depoimentos": [
+    {
+      "texto": "Bandas sempre ótimas! Ambiente aconchegante e muito animado! A comida é maravilhosa",
+      "autor": "Ana"
+    },
+    {
+      "texto": "Lugar excelente, atendimento ótimo, open food variado e comida muito boa, recomendo muito!",
+      "autor": "Washington"
+    },
+    {
+      "texto": "Um dos melhores barzinhos de Curitiba",
+      "autor": "Cirlene"
+    }
+  ],
+  "maps_link": "https://www.google.com/maps/search/?api=1&query=Sebas+Rock+Bar%2C+Rua+Anne+Frank%2C+3644%2C+Curitiba+-+PR"
 }
